@@ -75,23 +75,6 @@
       "tier": 1
     },
     {
-      "repository": "apt-anet-playwright",
-      "manifests": [
-        "core",
-        "documentation",
-        "ux-review"
-      ],
-      "platforms": [
-        "codex",
-        "claude",
-        "copilot",
-        "gemini",
-        "cursor"
-      ],
-      "validation": [],
-      "tier": 3
-    },
-    {
       "repository": "apt-anet-relaytests",
       "manifests": [
         "core"
@@ -305,23 +288,6 @@
       "tier": 2
     },
     {
-      "repository": "apt-playwright-compass",
-      "manifests": [
-        "core",
-        "documentation",
-        "ux-review"
-      ],
-      "platforms": [
-        "codex",
-        "claude",
-        "copilot",
-        "gemini",
-        "cursor"
-      ],
-      "validation": [],
-      "tier": 3
-    },
-    {
       "repository": "apt-security-harness",
       "manifests": [
         "core",
@@ -339,23 +305,6 @@
         "python -m ruff check .",
         "python -m pyright"
       ],
-      "tier": 3
-    },
-    {
-      "repository": "apt-vas-ent-playwright",
-      "manifests": [
-        "core",
-        "documentation",
-        "ux-review"
-      ],
-      "platforms": [
-        "codex",
-        "claude",
-        "copilot",
-        "gemini",
-        "cursor"
-      ],
-      "validation": [],
       "tier": 3
     },
     {
@@ -381,23 +330,6 @@
         "pnpm check:alignment"
       ],
       "tier": 1
-    },
-    {
-      "repository": "apt-vas-smb-playwright",
-      "manifests": [
-        "core",
-        "documentation",
-        "ux-review"
-      ],
-      "platforms": [
-        "codex",
-        "claude",
-        "copilot",
-        "gemini",
-        "cursor"
-      ],
-      "validation": [],
-      "tier": 3
     },
     {
       "repository": "apt-vas-smb-training",
@@ -441,6 +373,25 @@
         "npm run build"
       ],
       "tier": 2
+    },
+    {
+      "repository": "apt-payments-playwright",
+      "manifests": [
+        "core",
+        "documentation",
+        "ux-review"
+      ],
+      "platforms": [
+        "codex",
+        "claude",
+        "copilot",
+        "gemini",
+        "cursor"
+      ],
+      "validation": [
+        "pnpm check"
+      ],
+      "tier": 3
     }
   ]
 }

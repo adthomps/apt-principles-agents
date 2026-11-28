@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "owner": "APT",
-  "last_updated": "2026-10-12",
+  "last_updated": "2026-11-27",
   "description": "How workspace repos relate: PROJECTS.md grouping, which repos feed which knowledge source, and which files are copies of a source of truth. Names and descriptions stay in each repo's docs/project-identity.md.",
   "groups": [
     {
@@ -18,13 +18,13 @@
       "id": "anet",
       "title": "Authorize.Net",
       "intro": "`apt-anet-training` is the main knowledge source. The other repos here feed it or test special cases.",
-      "repositories": ["apt-anet-training", "apt-anet-integration-toolbox", "apt-anet-playwright", "apt-anet-relaytests", "apt-anet-security-sdk"]
+      "repositories": ["apt-anet-training", "apt-anet-integration-toolbox", "apt-anet-relaytests", "apt-anet-security-sdk"]
     },
     {
       "id": "vas-smb",
       "title": "VAS SMB (with VAS Enterprise as reference)",
       "intro": "`apt-vas-smb-training` is the main knowledge source. VAS Enterprise is a larger, more complex version of VAS SMB, used as reference and not as a migration target.",
-      "repositories": ["apt-vas-smb-training", "apt-vas-integration-toolbox", "apt-vas-smb-playwright", "apt-vas-ent-playwright"]
+      "repositories": ["apt-vas-smb-training", "apt-vas-integration-toolbox"]
     },
     {
       "id": "anet-vas-move",
@@ -34,16 +34,16 @@
     },
     {
       "id": "playwright",
-      "title": "Playwright overview",
-      "repositories": ["apt-playwright-compass"]
+      "title": "Playwright (all brands)",
+      "intro": "`apt-payments-playwright` explores and tests Authorize.Net, VAS SMB and VAS Enterprise with one shared engine, and its Compass dashboard gives one view across them. It feeds both training repos.",
+      "repositories": ["apt-payments-playwright"]
     }
   ],
   "feeds": [
-    { "to": "apt-anet-training", "from": ["apt-anet-integration-toolbox", "apt-anet-playwright"] },
-    { "to": "apt-vas-smb-training", "from": ["apt-vas-integration-toolbox", "apt-vas-smb-playwright", "apt-vas-ent-playwright"] },
+    { "to": "apt-anet-training", "from": ["apt-anet-integration-toolbox", "apt-payments-playwright"] },
+    { "to": "apt-vas-smb-training", "from": ["apt-vas-integration-toolbox", "apt-payments-playwright"] },
     { "to": "apt-anet-vas-smb-move", "from": ["apt-anet-training", "apt-vas-smb-training"] },
-    { "to": "apt-developer-mcp-payments", "from": ["apt-anet-vas-smb-move"] },
-    { "to": "apt-playwright-compass", "from": ["apt-anet-playwright", "apt-vas-smb-playwright", "apt-vas-ent-playwright"] }
+    { "to": "apt-developer-mcp-payments", "from": ["apt-anet-vas-smb-move"] }
   ],
   "copies": [
     {
