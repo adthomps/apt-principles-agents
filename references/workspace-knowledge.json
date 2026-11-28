@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
   "owner": "APT",
-  "last_updated": "2026-11-27",
+  "last_updated": "2026-11-28",
   "description": "How workspace repos relate: PROJECTS.md grouping, which repos feed which knowledge source, and which files are copies of a source of truth. Names and descriptions stay in each repo's docs/project-identity.md.",
   "groups": [
     {
@@ -21,16 +21,16 @@
       "repositories": ["apt-payments-training"]
     },
     {
-      "id": "anet",
-      "title": "Authorize.Net",
-      "intro": "Authorize.Net knowledge now lives in `apt-payments-training` (`brands/anet`). The repos here feed it or test special cases.",
-      "repositories": ["apt-anet-integration-toolbox", "apt-anet-relaytests", "apt-anet-security-sdk"]
+      "id": "payments-toolbox",
+      "title": "Payments integration toolbox",
+      "intro": "`apt-payments-integration-toolbox` is one site and one Worker with an Authorize.Net section and a VAS SMB section, linked method to method by one registry. VAS Enterprise is cited only as labelled reference for VAS SMB, not as a migration target. It feeds `apt-payments-training`.",
+      "repositories": ["apt-payments-integration-toolbox"]
     },
     {
-      "id": "vas-smb",
-      "title": "VAS SMB (with VAS Enterprise as reference)",
-      "intro": "VAS SMB knowledge now lives in `apt-payments-training` (`brands/vas/smb`). VAS Enterprise is a larger, more complex version of VAS SMB, used as reference and not as a migration target.",
-      "repositories": ["apt-vas-integration-toolbox"]
+      "id": "anet",
+      "title": "Authorize.Net",
+      "intro": "Authorize.Net knowledge now lives in `apt-payments-training` (`brands/anet`) and ANET toolbox content in `apt-payments-integration-toolbox` (`/anet`). `apt-anet-integration-toolbox` stays deployed and frozen (fixes only). The other repos here test special cases.",
+      "repositories": ["apt-anet-integration-toolbox", "apt-anet-relaytests", "apt-anet-security-sdk"]
     },
     {
       "id": "anet-vas-move",
@@ -47,12 +47,12 @@
     {
       "id": "merged",
       "title": "Merged, to archive",
-      "intro": "Merged into `apt-payments-training` on 2026-11-27 and left untouched. Archive them when the merged repo is confirmed.",
-      "repositories": ["apt-anet-training", "apt-vas-smb-training"]
+      "intro": "Merged and left untouched: `apt-anet-training` and `apt-vas-smb-training` into `apt-payments-training` (2026-11-27), and `apt-vas-integration-toolbox` into `apt-payments-integration-toolbox` (2026-11-28). Archive them when the merged repos are confirmed.",
+      "repositories": ["apt-anet-training", "apt-vas-smb-training", "apt-vas-integration-toolbox"]
     }
   ],
   "feeds": [
-    { "to": "apt-payments-training", "from": ["apt-anet-integration-toolbox", "apt-vas-integration-toolbox", "apt-payments-playwright"] },
+    { "to": "apt-payments-training", "from": ["apt-payments-integration-toolbox", "apt-payments-playwright"] },
     { "to": "apt-anet-vas-smb-move", "from": ["apt-payments-training"] },
     { "to": "apt-developer-mcp-payments", "from": ["apt-anet-vas-smb-move"] }
   ],

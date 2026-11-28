@@ -414,6 +414,36 @@
         "python tools/validate_docs.py"
       ],
       "tier": 3
+    },
+    {
+      "repository": "apt-payments-integration-toolbox",
+      "manifests": [
+        "core",
+        "cloudflare",
+        "documentation",
+        "api-review",
+        "ux-review",
+        "security",
+        "payments",
+        "governance",
+        "training",
+        "migration",
+        "modernization",
+        "ai-development",
+        "working-backwards",
+        "design"
+      ],
+      "platforms": [
+        "codex",
+        "claude",
+        "copilot",
+        "gemini",
+        "cursor"
+      ],
+      "validation": [
+        "corepack pnpm validate:apt"
+      ],
+      "tier": 1
     }
   ]
 }
