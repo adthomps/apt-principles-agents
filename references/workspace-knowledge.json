@@ -15,16 +15,22 @@
       "repositories": ["apt-commerce", "apt-health", "apt-novel-reviewer", "apt-grey-rain", "crt-world"]
     },
     {
+      "id": "payments-training",
+      "title": "Payments training",
+      "intro": "`apt-payments-training` is the main knowledge source for Authorize.Net and CYBS / VAS / VAS SMB, with an area per brand and room for more.",
+      "repositories": ["apt-payments-training"]
+    },
+    {
       "id": "anet",
       "title": "Authorize.Net",
-      "intro": "`apt-anet-training` is the main knowledge source. The other repos here feed it or test special cases.",
-      "repositories": ["apt-anet-training", "apt-anet-integration-toolbox", "apt-anet-relaytests", "apt-anet-security-sdk"]
+      "intro": "Authorize.Net knowledge now lives in `apt-payments-training` (`brands/anet`). The repos here feed it or test special cases.",
+      "repositories": ["apt-anet-integration-toolbox", "apt-anet-relaytests", "apt-anet-security-sdk"]
     },
     {
       "id": "vas-smb",
       "title": "VAS SMB (with VAS Enterprise as reference)",
-      "intro": "`apt-vas-smb-training` is the main knowledge source. VAS Enterprise is a larger, more complex version of VAS SMB, used as reference and not as a migration target.",
-      "repositories": ["apt-vas-smb-training", "apt-vas-integration-toolbox"]
+      "intro": "VAS SMB knowledge now lives in `apt-payments-training` (`brands/vas/smb`). VAS Enterprise is a larger, more complex version of VAS SMB, used as reference and not as a migration target.",
+      "repositories": ["apt-vas-integration-toolbox"]
     },
     {
       "id": "anet-vas-move",
@@ -37,12 +43,17 @@
       "title": "Playwright (all brands)",
       "intro": "`apt-payments-playwright` explores and tests Authorize.Net, VAS SMB and VAS Enterprise with one shared engine, and its Compass dashboard gives one view across them. It feeds both training repos.",
       "repositories": ["apt-payments-playwright"]
+    },
+    {
+      "id": "merged",
+      "title": "Merged, to archive",
+      "intro": "Merged into `apt-payments-training` on 2026-11-27 and left untouched. Archive them when the merged repo is confirmed.",
+      "repositories": ["apt-anet-training", "apt-vas-smb-training"]
     }
   ],
   "feeds": [
-    { "to": "apt-anet-training", "from": ["apt-anet-integration-toolbox", "apt-payments-playwright"] },
-    { "to": "apt-vas-smb-training", "from": ["apt-vas-integration-toolbox", "apt-payments-playwright"] },
-    { "to": "apt-anet-vas-smb-move", "from": ["apt-anet-training", "apt-vas-smb-training"] },
+    { "to": "apt-payments-training", "from": ["apt-anet-integration-toolbox", "apt-vas-integration-toolbox", "apt-payments-playwright"] },
+    { "to": "apt-anet-vas-smb-move", "from": ["apt-payments-training"] },
     { "to": "apt-developer-mcp-payments", "from": ["apt-anet-vas-smb-move"] }
   ],
   "copies": [

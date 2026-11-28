@@ -392,6 +392,28 @@
         "pnpm check"
       ],
       "tier": 3
+    },
+    {
+      "repository": "apt-payments-training",
+      "manifests": [
+        "core",
+        "documentation",
+        "api-review",
+        "security",
+        "payments",
+        "training"
+      ],
+      "platforms": [
+        "codex",
+        "claude",
+        "copilot",
+        "gemini",
+        "cursor"
+      ],
+      "validation": [
+        "python tools/validate_docs.py"
+      ],
+      "tier": 3
     }
   ]
 }
