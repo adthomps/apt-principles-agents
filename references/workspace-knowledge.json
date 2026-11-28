@@ -15,34 +15,16 @@
       "repositories": ["apt-commerce", "apt-health", "apt-novel-reviewer", "apt-grey-rain", "crt-world"]
     },
     {
-      "id": "payments-training",
-      "title": "Payments training",
-      "intro": "`apt-payments-training` is the main knowledge source for Authorize.Net and CYBS / VAS / VAS SMB, with an area per brand and room for more.",
-      "repositories": ["apt-payments-training"]
-    },
-    {
-      "id": "payments-toolbox",
-      "title": "Payments integration toolbox",
-      "intro": "`apt-payments-integration-toolbox` is one site and one Worker with an Authorize.Net section and a VAS SMB section, linked method to method by one registry. VAS Enterprise is cited only as labelled reference for VAS SMB, not as a migration target. It feeds `apt-payments-training`.",
-      "repositories": ["apt-payments-integration-toolbox"]
+      "id": "payments",
+      "title": "Payments: Authorize.Net, VAS and VAS SMB",
+      "intro": "The consolidated payments repos. `apt-payments-training` is the main knowledge source, with an area per brand. `apt-payments-integration-toolbox` (one site, `/anet` and `/vas`) and `apt-payments-playwright` (ANET, VAS SMB and VAS Enterprise explorers, plus Compass) feed it. `apt-anet-vas-smb-move` owns the move from Authorize.Net to VAS SMB and from older CyberSource integrations to VAS, including the move briefs. `apt-developer-mcp-payments` (the VAS Developer MCP) takes the catalog and briefs from the move repo and is evaluated against the cases in `apt-anet-vas-migration-acceptance`. VAS Enterprise is reference for VAS SMB, not a migration target.",
+      "repositories": ["apt-payments-training", "apt-payments-integration-toolbox", "apt-payments-playwright", "apt-anet-vas-smb-move", "apt-developer-mcp-payments", "apt-anet-vas-migration-acceptance"]
     },
     {
       "id": "anet",
-      "title": "Authorize.Net",
-      "intro": "Authorize.Net knowledge now lives in `apt-payments-training` (`brands/anet`) and ANET toolbox content in `apt-payments-integration-toolbox` (`/anet`). `apt-anet-integration-toolbox` stays deployed and frozen (fixes only). The other repos here test special cases.",
+      "title": "Authorize.Net (standalone)",
+      "intro": "Authorize.Net repos kept on their own. `apt-anet-integration-toolbox` stays deployed and frozen (fixes only); its content is maintained in `apt-payments-integration-toolbox`. The relay tests and the security SDK test special cases.",
       "repositories": ["apt-anet-integration-toolbox", "apt-anet-relaytests", "apt-anet-security-sdk"]
-    },
-    {
-      "id": "anet-vas-move",
-      "title": "Authorize.Net to VAS SMB move",
-      "intro": "`apt-anet-vas-smb-move` is the source of truth for the move. It draws on both training repos. The MCP takes its migration knowledge from the move repo, and the acceptance repo is what the MCP is tested against.",
-      "repositories": ["apt-anet-vas-smb-move", "apt-developer-mcp-payments", "apt-anet-vas-migration-acceptance"]
-    },
-    {
-      "id": "playwright",
-      "title": "Playwright (all brands)",
-      "intro": "`apt-payments-playwright` explores and tests Authorize.Net, VAS SMB and VAS Enterprise with one shared engine, and its Compass dashboard gives one view across them. It feeds both training repos.",
-      "repositories": ["apt-payments-playwright"]
     },
     {
       "id": "merged",
