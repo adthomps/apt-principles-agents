@@ -62,6 +62,12 @@
       "source": "apt-anet-vas-smb-move/data/migration-catalog.json",
       "copy": "apt-developer-mcp-payments/knowledge/smb-migration/catalog.json",
       "refresh": "npm run sync:catalog in apt-developer-mcp-payments"
+    },
+    {
+      "id": "move-briefs",
+      "source": "apt-anet-vas-smb-move/data/move-briefs.json",
+      "copy": "apt-developer-mcp-payments/knowledge/smb-migration/move-briefs.json",
+      "refresh": "npm run sync:catalog in apt-developer-mcp-payments"
     }
   ]
 }
