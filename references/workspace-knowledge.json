@@ -25,12 +25,6 @@
       "title": "Authorize.Net (standalone)",
       "intro": "Authorize.Net repos kept on their own. `apt-anet-integration-toolbox` stays deployed and frozen (fixes only); its content is maintained in `apt-payments-integration-toolbox`. The relay tests and the security SDK test special cases.",
       "repositories": ["apt-anet-integration-toolbox", "apt-anet-relaytests", "apt-anet-security-sdk"]
-    },
-    {
-      "id": "merged",
-      "title": "Merged, to archive",
-      "intro": "Merged and left untouched: `apt-anet-training` and `apt-vas-smb-training` into `apt-payments-training` (2026-11-27), and `apt-vas-integration-toolbox` into `apt-payments-integration-toolbox` (2026-11-28). Archive them when the merged repos are confirmed.",
-      "repositories": ["apt-anet-training", "apt-vas-smb-training", "apt-vas-integration-toolbox"]
     }
   ],
   "feeds": [

@@ -17,12 +17,12 @@
           "status": "direction"
         },
         {
-          "repository": "apt-anet-training",
+          "repository": "apt-payments-training",
           "tag": "merchant",
           "status": "in-review"
         },
         {
-          "repository": "apt-vas-smb-training",
+          "repository": "apt-payments-training",
           "tag": "merchant",
           "status": "draft"
         }
@@ -46,16 +46,16 @@
           "status": "direction"
         },
         {
-          "repository": "apt-anet-training",
+          "repository": "apt-payments-training",
           "tag": "partner",
-          "path": "content/foundations/03-customer-types.md",
+          "path": "brands/anet/content/foundations/03-customer-types.md",
           "name": "Acquiring Partners",
           "status": "in-review"
         },
         {
-          "repository": "apt-vas-smb-training",
+          "repository": "apt-payments-training",
           "tag": "partner",
-          "path": "content/foundations/03-audiences-and-relationships.md",
+          "path": "brands/vas/smb/content/foundations/03-audiences-and-relationships.md",
           "name": "Partners (merchant boarding, residuals)",
           "status": "draft"
         }
@@ -90,9 +90,9 @@
       "description": "Refers merchants and receives referral compensation without operating their accounts.",
       "sources": [
         {
-          "repository": "apt-anet-training",
+          "repository": "apt-payments-training",
           "tag": "partner",
-          "path": "content/foundations/03-customer-types.md",
+          "path": "brands/anet/content/foundations/03-customer-types.md",
           "name": "Referral Partners",
           "status": "in-review"
         }
@@ -114,14 +114,14 @@
           "status": "direction"
         },
         {
-          "repository": "apt-anet-training",
+          "repository": "apt-payments-training",
           "tag": "isv",
           "status": "in-review"
         },
         {
-          "repository": "apt-vas-smb-training",
+          "repository": "apt-payments-training",
           "tag": "isv",
-          "path": "content/foundations/03-audiences-and-relationships.md",
+          "path": "brands/vas/smb/content/foundations/03-audiences-and-relationships.md",
           "name": "Technology partners / ISVs",
           "status": "draft"
         },
@@ -164,12 +164,12 @@
       "description": "The person writing the integration, whether at a merchant, ISV, or tech partner. A role audience, not an account.",
       "sources": [
         {
-          "repository": "apt-anet-training",
+          "repository": "apt-payments-training",
           "tag": "developer",
           "status": "in-review"
         },
         {
-          "repository": "apt-vas-smb-training",
+          "repository": "apt-payments-training",
           "tag": "developer",
           "status": "draft"
         },
@@ -180,14 +180,14 @@
           "status": "direction"
         },
         {
-          "repository": "apt-vas-integration-toolbox",
-          "path": "docs/apt/personas/README.md",
+          "repository": "apt-payments-integration-toolbox",
+          "path": "docs/apt/vas/personas/README.md",
           "name": "Migrating Developer",
           "status": "direction"
         },
         {
-          "repository": "apt-vas-integration-toolbox",
-          "path": "docs/apt/personas/README.md",
+          "repository": "apt-payments-integration-toolbox",
+          "path": "docs/apt/vas/personas/README.md",
           "name": "New VAS SMB Developer",
           "status": "direction"
         }

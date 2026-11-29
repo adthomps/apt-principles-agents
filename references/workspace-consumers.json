@@ -99,25 +99,6 @@
       "tier": 3
     },
     {
-      "repository": "apt-anet-training",
-      "manifests": [
-        "core",
-        "documentation",
-        "payments",
-        "training",
-        "api-review"
-      ],
-      "platforms": [
-        "codex",
-        "claude",
-        "copilot",
-        "gemini",
-        "cursor"
-      ],
-      "validation": [],
-      "tier": 3
-    },
-    {
       "repository": "apt-anet-vas-migration-acceptance",
       "manifests": [
         "core",
@@ -305,49 +286,6 @@
         "python -m ruff check .",
         "python -m pyright"
       ],
-      "tier": 3
-    },
-    {
-      "repository": "apt-vas-integration-toolbox",
-      "manifests": [
-        "core",
-        "cloudflare",
-        "documentation",
-        "api-review",
-        "security",
-        "payments",
-        "governance",
-        "working-backwards",
-        "migration"
-      ],
-      "platforms": [
-        "codex",
-        "claude",
-        "copilot",
-        "gemini"
-      ],
-      "validation": [
-        "pnpm check:alignment"
-      ],
-      "tier": 1
-    },
-    {
-      "repository": "apt-vas-smb-training",
-      "manifests": [
-        "core",
-        "documentation",
-        "payments",
-        "training",
-        "api-review"
-      ],
-      "platforms": [
-        "codex",
-        "claude",
-        "copilot",
-        "gemini",
-        "cursor"
-      ],
-      "validation": [],
       "tier": 3
     },
     {
