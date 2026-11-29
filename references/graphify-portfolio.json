@@ -67,11 +67,11 @@
         "source_location": "Canonical Ownership"
       },
       {
-        "source": "apt-anet-training",
-        "target": "apt-anet-integration-toolbox",
+        "source": "apt-payments-training",
+        "target": "apt-payments-integration-toolbox",
         "relation": "provides_training_truth_for",
-        "source_file": "WORKSPACE_PROJECT_INVENTORY_2026-09-26.md",
-        "source_location": "Authorize.Net and the move to VAS"
+        "source_file": "PROJECTS.md",
+        "source_location": "Payments: Authorize.Net, VAS and VAS SMB"
       },
       {
         "source": "apt-anet-vas-smb-move",
@@ -114,27 +114,6 @@
         "relation": "complementary_security_scope",
         "source_file": "WORKSPACE_PROJECT_INVENTORY_2026-09-26.md",
         "source_location": "Relationships to preserve"
-      },
-      {
-        "source": "apt-playwright-compass",
-        "target": "apt-anet-playwright",
-        "relation": "aggregates_explorer",
-        "source_file": "WORKSPACE_PROJECT_INVENTORY_2026-09-26.md",
-        "source_location": "Playwright explorers"
-      },
-      {
-        "source": "apt-playwright-compass",
-        "target": "apt-vas-ent-playwright",
-        "relation": "aggregates_explorer",
-        "source_file": "WORKSPACE_PROJECT_INVENTORY_2026-09-26.md",
-        "source_location": "Playwright explorers"
-      },
-      {
-        "source": "apt-playwright-compass",
-        "target": "apt-vas-smb-playwright",
-        "relation": "aggregates_explorer",
-        "source_file": "WORKSPACE_PROJECT_INVENTORY_2026-09-26.md",
-        "source_location": "Playwright explorers"
       }
     ]
   },
@@ -312,7 +291,7 @@
       "reason": "Small fixed-behavior Worker collection with an adequate README matrix."
     },
     {
-      "name": "apt-anet-training",
+      "name": "apt-payments-training",
       "participation": "local-content",
       "wave": 2,
       "graphify_guide": "docs/graphify.md",
@@ -320,14 +299,22 @@
         "mode": "authored-markdown",
         "source_roots": [],
         "source_files": [
-          "content/foundations/index.md",
-          "content/foundations/01-payments-ecosystem.md",
-          "content/foundations/05-payment-acceptance.md",
-          "content/foundations/07-recurring-and-stored-payments.md",
-          "content/foundations/08-fraud-and-risk.md",
-          "content/foundations/09-developer-and-integration.md",
-          "content/foundations/10-reporting-and-settlement.md",
-          "content/foundations/12-architecture-overview.md"
+          "brands/anet/content/foundations/index.md",
+          "brands/anet/content/foundations/01-payments-ecosystem.md",
+          "brands/anet/content/foundations/05-payment-acceptance.md",
+          "brands/anet/content/foundations/07-recurring-and-stored-payments.md",
+          "brands/anet/content/foundations/08-fraud-and-risk.md",
+          "brands/anet/content/foundations/09-developer-and-integration.md",
+          "brands/anet/content/foundations/10-reporting-and-settlement.md",
+          "brands/anet/content/foundations/12-architecture-overview.md",
+          "brands/vas/smb/content/foundations/index.md",
+          "brands/vas/smb/content/foundations/01-what-is-vas-smb.md",
+          "brands/vas/smb/content/foundations/02-accounts-and-environments.md",
+          "brands/vas/smb/content/foundations/04-onboarding-and-boarding.md",
+          "brands/vas/smb/content/foundations/05-payment-acceptance.md",
+          "brands/vas/smb/content/foundations/09-developer-integration.md",
+          "brands/vas/smb/content/api/overview.md",
+          "brands/vas/smb/content/online-checkout/index.md"
         ],
         "excluded_paths": [
           "archive",
@@ -337,9 +324,9 @@
         "provisional": false
       },
       "starter_queries": [
-        "How do the foundations connect merchant operations, payments, risk, integration, and settlement?",
-        "How are legacy integrations and current checkout methods organized across the Authorize.Net knowledge pack?",
-        "Which training topics are source-backed, and where does the documentation identify review gaps?"
+        "How do the Authorize.Net foundations connect merchant operations, payments, risk, integration, and settlement?",
+        "Which VAS SMB outline topics correspond to Authorize.Net foundation topics, and which correspondences are only leads?",
+        "Which training topics are source-backed, and where do the brand areas identify review gaps?"
       ]
     },
     {
@@ -536,37 +523,6 @@
         "How are resolved, still-present, and new findings calculated across versions?",
         "What would be affected by adding a review mode or manuscript format?",
         "Where are the local-only, no-rewriting, and no-chat boundaries enforced?"
-      ]
-    },
-    {
-      "name": "apt-vas-smb-training",
-      "participation": "local-content",
-      "wave": 2,
-      "graphify_guide": "docs/graphify.md",
-      "local_graph": {
-        "mode": "authored-markdown",
-        "source_roots": [],
-        "source_files": [
-          "content/foundations/index.md",
-          "content/foundations/01-what-is-vas-smb.md",
-          "content/foundations/02-accounts-and-environments.md",
-          "content/foundations/04-onboarding-and-boarding.md",
-          "content/foundations/05-payment-acceptance.md",
-          "content/foundations/09-developer-integration.md",
-          "content/api/overview.md",
-          "content/online-checkout/index.md"
-        ],
-        "excluded_paths": [
-          "archive",
-          "graphify-out",
-          "sources"
-        ],
-        "provisional": false
-      },
-      "starter_queries": [
-        "How are VAS SMB audiences, accounts, onboarding, payment acceptance, and merchant operations outlined?",
-        "How do the API, checkout, portal, partner, and risk topic outlines connect?",
-        "Which topics remain draft outlines or identify unresolved SMB entitlement and partner questions?"
       ]
     },
     {
